@@ -1,5 +1,7 @@
 # AI Tools Guide — دليل أدوات الذكاء الاصطناعي
 
+**Live demo:** https://mohamedashraf-web.github.io/ai-tools-guide-ar/
+
 An Arabic-first, RTL landing page that lists well-known AI tools and helps a reader pick one without getting lost. React + hand-written CSS, no UI library, no framework theme.
 
 ![Screenshot](./screenshot.png)
